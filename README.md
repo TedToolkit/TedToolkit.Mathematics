@@ -1,6 +1,6 @@
 # TedToolkit.Mathematics
 
-[![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](COPYING.LESSER)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![NuGet: Asymptotic](https://img.shields.io/nuget/v/TedToolkit.Mathematics.Asymptotic?label=Asymptotic)](https://www.nuget.org/packages/TedToolkit.Mathematics.Asymptotic)
 [![NuGet: Interval](https://img.shields.io/nuget/v/TedToolkit.Mathematics.Interval?label=Interval)](https://www.nuget.org/packages/TedToolkit.Mathematics.Interval)
 
@@ -121,4 +121,4 @@ GitHub Actions uses the shared TedToolkit build workflow.
 
 ## License
 
-Licensed under [LGPL-3.0](COPYING.LESSER). See [COPYING](COPYING) and [COPYING.LESSER](COPYING.LESSER).
+Licensed under [MIT](LICENSE). See [LICENSE](LICENSE).
