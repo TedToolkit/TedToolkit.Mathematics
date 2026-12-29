@@ -9,7 +9,8 @@
 
   <PropertyGroup>
     <Title>TedToolkit.Mathematics.Interval</Title>
-    <Description>A small .NET library for working with mathematical intervals and normalized sets of intervals.</Description>
+    <Description>Strongly typed .NET library for mathematical intervals, boundary relations, and normalized interval sets.</Description>
+    <PackageTags>math;mathematics;interval;interval-set;ranges;dotnet</PackageTags>
     <NoWarn>$(NoWarn);CA1724</NoWarn>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
