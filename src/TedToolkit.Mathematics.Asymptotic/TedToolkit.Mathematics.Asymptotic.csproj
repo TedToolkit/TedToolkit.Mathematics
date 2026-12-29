@@ -5,7 +5,8 @@
 
   <PropertyGroup>
     <Title>TedToolkit.Mathematics.Asymptotic</Title>
-    <Description>A small .NET library for modeling asymptotic expressions and comparing their behavior as x approaches positive infinity.</Description>
+    <Description>Strongly typed .NET library for modeling asymptotic expressions and comparing limit behavior as x approaches positive infinity.</Description>
+    <PackageTags>math;mathematics;asymptotic;limits;polynomials;dotnet</PackageTags>
     <TargetFrameworks>net7.0;net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
     <NoWarn>$(NoWarn);CA1000;CA2225</NoWarn>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
