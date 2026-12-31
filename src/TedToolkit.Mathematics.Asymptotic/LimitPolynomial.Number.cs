@@ -1,7 +1,7 @@
 // -----------------------------------------------------------------------
 // <copyright file="LimitPolynomial.Number.cs" company="TedToolkit">
 // Copyright (c) TedToolkit. All rights reserved.
-// Licensed under the LGPL-3.0 license. See COPYING, COPYING.LESSER file in the project root for full license information.
+// Licensed under the MIT license. See LICENSE file in the project root for full license information.
 // </copyright>
 // -----------------------------------------------------------------------
 
@@ -614,7 +614,7 @@ public readonly partial struct LimitPolynomial<TCoefficient, TExponent> :
     /// <inheritdoc />
     public static LimitPolynomial<TCoefficient, TExponent> MultiplicativeIdentity { get; } = One;
 
-    /// <inheritdoc cref="IBinaryInteger{TSelf}.DivRem"/>
+    /// <inheritdoc cref="IBinaryInteger{TSelf}.DivRem(TSelf, TSelf)"/>
     public static (LimitPolynomial<TCoefficient, TExponent> Quotient, LimitPolynomial<TCoefficient, TExponent>
         Remainder) DivRem(
             in LimitPolynomial<TCoefficient, TExponent> dividend,

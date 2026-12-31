@@ -1,6 +1,6 @@
 # TedToolkit.Mathematics
 
-[![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](COPYING.LESSER)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![NuGet: Asymptotic](https://img.shields.io/nuget/v/TedToolkit.Mathematics.Asymptotic?label=Asymptotic)](https://www.nuget.org/packages/TedToolkit.Mathematics.Asymptotic)
 [![NuGet: Interval](https://img.shields.io/nuget/v/TedToolkit.Mathematics.Interval?label=Interval)](https://www.nuget.org/packages/TedToolkit.Mathematics.Interval)
 
@@ -46,7 +46,7 @@ Key public types:
 - `LimitResult<TValue>`
 - `LimitState`
 
-Target frameworks: `net7.0`, `net8.0`, `net9.0`, `net10.0`.
+Target frameworks: `net7.0`, `net8.0`, `net9.0`, `net10.0`, `net11.0`.
 
 Package documentation: [src/TedToolkit.Mathematics.Asymptotic/README.md](src/TedToolkit.Mathematics.Asymptotic/README.md)
 
@@ -78,7 +78,7 @@ Key public types:
 - `BoundaryType`
 - `RelationType`
 
-Target frameworks: `net6.0`, `net7.0`, `net8.0`, `net9.0`, `net10.0`, `net472`, `net48`, `netstandard2.0`, `netstandard2.1`.
+Target frameworks: `net6.0`, `net7.0`, `net8.0`, `net9.0`, `net10.0`, `net11.0`, `net472`, `net48`, `netstandard2.0`, `netstandard2.1`.
 
 Package documentation: [src/TedToolkit.Mathematics.Interval/README.md](src/TedToolkit.Mathematics.Interval/README.md)
 
@@ -91,27 +91,17 @@ src/
 tests/
   TedToolkit.Mathematics.Asymptotic.Tests/
   TedToolkit.Mathematics.Interval.Tests/
-Build/
-  Build.csproj
-externals/
-  TedToolkit/
 ```
 
-The `externals/TedToolkit` submodule provides shared build props and repository build infrastructure.
+MSBuild restores the shared configuration from the version of `TedToolkit.Build.Sdk` pinned in `global.json`.
 
 ## Development
 
-Clone with submodules:
+Clone the repository:
 
 ```shell
-git clone --recursive <repository-url>
+git clone <repository-url>
 cd TedToolkit.Mathematics
-```
-
-If needed later:
-
-```shell
-git submodule update --init --recursive
 ```
 
 Build the solution:
@@ -127,12 +117,8 @@ dotnet run --project tests/TedToolkit.Mathematics.Asymptotic.Tests/TedToolkit.Ma
 dotnet run --project tests/TedToolkit.Mathematics.Interval.Tests/TedToolkit.Mathematics.Interval.Tests.csproj -c Release
 ```
 
-Run the repository pipeline:
-
-```shell
-dotnet run --project Build/Build.csproj
-```
+GitHub Actions uses the shared TedToolkit build workflow.
 
 ## License
 
-Licensed under [LGPL-3.0](COPYING.LESSER). See [COPYING](COPYING) and [COPYING.LESSER](COPYING.LESSER).
+Licensed under [MIT](LICENSE). See [LICENSE](LICENSE).
